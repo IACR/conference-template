@@ -163,7 +163,7 @@
           Additional information
         </h3>
         <p>
-          IACR dues are $50 for regular attendees and $25 for student
+          IACR dues are $80 for regular attendees and $40 for student
           attendees.
         </p>
         <p>
